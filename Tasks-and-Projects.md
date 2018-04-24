@@ -5,3 +5,5 @@ Tasks are created by selecting the "+" in the top right corner of the main windo
 Users can select Edit Task at the top of the main window in order to modify different fields. Currently, all data must be reentered regardless of whether it is changed or not.
 
 There are multiple sorting options available at the top of the main window, which change the display order of the tasks below. There are also options for Day and Week views which only display tasks due for the current day or week.
+
+Next to the sort options is the Add Collaborator button, which requests a username. This user will then be able to view all of your tasks in addition to their own at the bottom of the screen in an area labelled "Shared with You".
