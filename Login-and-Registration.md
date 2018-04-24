@@ -1,0 +1,1 @@
+Once running Todo-It, users are to navigate to (localhost)/task where they are prompted to register or log in. For registration purposes, the user must provide a first and last name, username, email, and password. Following successful registration or login, the user is then redirected to (localhost)/home, the Todo-It homepage.
